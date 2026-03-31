@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="nave h-15  bg-yellow-700 ">
+      <div class="logo">
+        <img class="h-19 -mt-3 cursor-pointer " src="./logo.png" alt="">
+      </div>
+      <div class="menu">
+        <ul class="flex gap-5 justify-end -mt-13 mr-5 text-white cursor-pointer">
+          <li class="hover:font-bold delay-150"><a href="#story">Our Story</a></li>
+          <li class="hover:font-bold delay-150"><a href="#product">Our Product</a></li>
+          <li class="hover:font-bold delay-150"><a href="#recipe">Recipe</a></li>
+          <li class="hover:font-bold delay-150">contact</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="Home_page bg-radial from-yellow-500 from-20% to-yellow-700 h-136">
+      <img class="h-80 ml-30 relative top-30 hover:scale-105 delay-200 cursor-pointer"
+        src="https://5.imimg.com/data5/RR/RR/GLADMIN-/images-aashirvad-atta-center-all-packets.png" alt="">
+    </div>
+
+    <div class="chocobar bg-[url(ghav.avif)] h-470 bg-cover bg-fixed bg-no-repeat mt-1 cursor-pointer">
+      <div class="About-Me bg-white/90 h-470">
+
+        <div class="About">
+          <p class="text-black text-center relative top-10 text-3xl font-bold font-['Lora']">About Me</p>
+          <p class="mt-17 w-150 ml-70">The brand emphasizes the "Nurturing with Love" philosophy, positioning itself as
+            a provider of high-quality, authentic whole wheat flour that retains the nutritional value of the grain.
+            They primarily use the traditional "chakki-grind" process to ensure the flour is pure and helps in making
+            soft rotis. Over the years, the brand has expanded its portfolio to include various versions such as
+            Aashirvaad Select (made from 100% Sharbati wheat), Multi-grain Atta, and Sugar Release Control Atta.</p>
+          <button class="bg-yellow-300 rounded-full p-1 ml-128 cursor-pointer hover:bg-yellow-400 mt-8 ">See
+            More</button>
+        </div>
+
+        <div class="Story" id="story">
+          <p   class="text-black text-center relative top-10 text-3xl font-bold font-['Lora']">Our Story</p>
+          <iframe width="990" height="400" controls="loop" class="mt-15  ml-12"
+            src="https://www.youtube.com/embed/Y_L6GhJcEWk" title="Aashirvaad Atta with Multigrains" frameborder="0"
+            allow="accelerometer; autoplay ; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <p class="w-160 ml-55 mt-4">The story of Aashirvaad Aata is a landmark tale of how a corporate giant, ITC,
+            successfully navigated the complex transition from unbranded to branded food staples in India. Launched in
+            2002, Aashirvaad entered a market where most Indian households still preferred buying raw wheat and grinding
+            it at local mills (chakki). To build trust, the brand focused on the promise of "purity" and the traditional
+            touch of a mother's blessing, which is where the name "Aashirvaad" (meaning blessing) originated. By
+            sourcing high-quality grains through ITC's innovative e-Choupal system—which connected the company directly
+            with farmers—they ensured a consistent supply of premium wheat like Sharbati...</p>
+          <button class="bg-yellow-300 rounded-full p-1 ml-124 cursor-pointer hover:bg-yellow-400 mt-8 ">See
+            More</button>
+        </div>
+
+        <div class="product w-full" id="product">
+          <p class="text-black text-center relative top-10 text-3xl font-bold font-['Lora']">Our Products</p>
+          <div class="products flex gap-5 mt-15 overflow-x-auto overflow-hidden ">
+
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-30 w-35 ml-4 mt-5 hover:scale-105"
+                src="https://s7ap1.scene7.com/is/image/itcportalprod/dq?fmt=webp-alpha" alt="">
+              <p class="font-bold ml-2">Aashirvad Multigrain </p>
+              <p class="ml-2 text-xs">200gm</p>
+              <p class="ml-2 text-xs font-bold">₹150.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+            </div>
+
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-30 w-25 ml-10 mt-5 hover:scale-105"
+                src="https://s7ap1.scene7.com/is/image/itcportalprod/Superior-MP-1?fmt=webp-alpha" alt="">
+              <p class="font-bold ml-2">Aashirvad  Aata</p>
+              <p class="ml-2 text-xs">500gm</p>
+              <p class="ml-2 text-xs font-bold">₹200.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+            </div>
+
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-30 w-35 ml-5 mt-5 hover:scale-105"
+                src="https://www.jamoona.com/cdn/shop/files/Aashirvaad-5kg--Exportpackung--Select-Sharbati-Atta-Weizenmehl-990347_1.png?v=1753203231" alt="">
+              <p class="font-bold ml-2">Aashirvad Select Aata</p>
+              <p class="ml-2 text-xs">5kg</p>
+              <p class="ml-2 text-xs font-bold">₹350.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+
+            </div>
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-30 w-35 ml-6 mt-5 hover:scale-105"
+                src="https://www.bbassets.com/media/uploads/p/l/40127505_9-aashirvaad-shudh-chakki-atta.jpg" alt="">
+              <p class="font-bold ml-2">Aashirvad chakki Aata</p>
+              <p class="ml-2 text-xs">5kg</p>
+              <p class="ml-2 text-xs font-bold">₹205.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+
+            </div>
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-30 w-35 ml-6 mt-5 hover:scale-105"
+                src="https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20whole%20wheat?fmt=webp-alpha" alt="">
+              <p class="font-bold ml-2">Aashirvad Organic Aata</p>
+              <p class="ml-2 text-xs">2kg</p>
+              <p class="ml-2 text-xs font-bold">₹230.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+
+            </div>
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-30 w-35 ml-6 mt-5 hover:scale-105"
+                src="https://desipantry.us/cdn/shop/files/81Jl6bSv6vL._SL1500.webp?v=1754953116" alt="">
+              <p class="font-bold ml-2">Aashirvad Low Gi Aata</p>
+              <p class="ml-2 text-xs">3kg</p>
+              <p class="ml-2 text-xs font-bold">₹100.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+
+            </div>
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-30 w-35 ml-6 mt-5 hover:scale-105"
+                src="https://www.bbassets.com/media/uploads/p/xl/40360374_1-aashirvaad-aashirvaad-meri-chakki-mp-sharbati-atta.jpg" alt="">
+              <p class="font-bold ml-2">Aashirvad  chakki Aata</p>
+              <p class="ml-2 text-xs">5kg</p>
+              <p class="ml-2 text-xs font-bold">₹305.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+
+            </div>
+            <div class="product1 h-73 min-w-[190px] rounded-xl border-2 border-gray-500">
+              <img class="h-35 w-38 ml-6  hover:scale-105"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=1080/da/cms-assets/cms/product/d281ca39-c34a-4764-a389-3081c5ef0ae1.png?bg_token=color.background.quaternary" alt="">
+              <p class="font-bold ml-2">Aashirvad Organic Aata</p>
+              <p class="ml-2 text-xs">1kg</p>
+              <p class="ml-2 text-xs font-bold">₹50.00</p>
+              <p class="ml-2">⭐⭐⭐⭐</p>
+              <button class="bg-yellow-300 rounded-full p-1 ml-2  cursor-pointer hover:bg-yellow-400 mt-2 ">Shop
+                Now</button>
+
+            </div>
+          </div>
+          <button class="bg-yellow-300 rounded-full p-1 ml-124 cursor-pointer hover:bg-yellow-400 mt-8 ">See
+            More</button>
+
+        </div>
+  
+        <div class="recipe" id="recipe">
+          <p class="text-black text-center relative top-10 text-3xl font-bold font-['Lora']">Our Recipe</p>
+          <div class="recipes flex gap-4">
+            <div class="recipe1">
+            <iframe class="mt-15" width="350" height="167" src="https://www.youtube.com/embed/551XbrMdLcY" title="Soft and Fluffy Rotis Every Time! Order Aashirvaad Chakki Atta Now! #Aashirvaad #SehoriAtta" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="recipe1">
+            <iframe class="mt-15" width="350" height="167" src="https://www.youtube.com/embed/SIj-TnfUs8E" title="How Chef Ranveer Brar Makes Perfect Soft Rotis | Aashirvaad Select Atta #AashirvaadSelectAtta" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="recipe1">
+            <iframe class="mt-15" width="350" height="167" src="https://www.youtube.com/embed/RQu530h45Cw" title="Aashirvaad Chakki MP Sehori Atta #Aashirvaad #MPSehoriAtta" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          </div>
+          <button class="bg-yellow-300 rounded-full p-1 ml-124 cursor-pointer hover:bg-yellow-400 mt-8 ">See
+            More</button>
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+
+    <div class="fotter bg-black h-10 mt-2">
+      <p class="text-white text-center pt-2">THANKYOU FOR WATCHING...!</p>
+    </div>
+  </div>
+
+
+  <div class="relative w-64 h-64 group bg-red-200">
+  <!-- <img src="./kurkure.png" alt=""> -->
+  <img 
+    src="./kurkure.png" 
+    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-0"
+  />
+
+  <!-- <img src="./kurkure2.png" alt=""> -->
+  <img 
+    src="./kurkure2.png" 
+    class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+  />
+</div>
+</body>
+
+</html>
