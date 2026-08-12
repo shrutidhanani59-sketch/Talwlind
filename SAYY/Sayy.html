@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <div class="wrapper bg-[#F6F1E8]">
+        <div class="top bg-[#7A8F6B]">
+            <p class="text-xs text-white text-center p-1">The Product will be dispatched within two days.</p>
+        </div>
+
+        <div class="nave flex justify-between p-4 hover:cursor-pointer">
+            <div class="logo">
+                <img class="h-6" src="./Sayy-new.png" alt="">
+            </div>
+
+            <div class="list">
+                <ul class="flex gap-5 text-xs ">
+                    <li>Home</li>
+                    <li class="relative group">
+                        <span class="cursor-pointer">
+                            Our Product ↓
+                        </span>
+
+                        <ul class="absolute hidden group-hover:block bg-white shadow-lg rounded-md mt-2 w-48 p-2">
+                            <li class="hover:bg-blue-100 p-2 rounded">Hair Serum</li>
+                            <li class="hover:bg-pink-100 p-2 rounded">Hair Oil</li>
+                            <li class="hover:bg-pink-100 p-2 rounded">Shampoo</li>
+                            <li class="hover:bg-pink-100 p-2 rounded">De-Tan Face Mask</li>
+                            <li class="hover:bg-pink-100 p-2 rounded">Cleanser</li>
+                        </ul>
+                    </li>
+                    <li>Combos</li>
+                    <li>New Arrival</li>
+                    <li>About Us</li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+
+            <div class="icon flex text-xs gap-3">
+                <i class="fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0);"></i>
+                <i class="fa-solid fa-user" style="color: rgb(0, 0, 0);"></i>
+                <i class="fa-solid fa-lock" style="color: rgb(0, 0, 0);"></i>
+            </div>
+        </div>
+
+        <div class="poster">
+            <img src="./Sayy-Banners_1.png" alt="">
+        </div>
+
+        <div class="deliver">
+            <img src="./Bangalore_We_Deliver_8.png" alt="">
+        </div>
+
+        <div class="shop">
+            <p class="text-center text-green-900 mt-5 font-serif font-bold">Shop by Categories</p>
+            <div class="categories flex justify-center mt-5">
+                <img class="h-32 rounded-[5px]" src="shop1.png" alt="">
+                <img class="h-32 rounded-[5px]" src="shop2.png" alt="">
+                <img class="h-32 rounded-[5px]" src="shop3.png" alt="">
+                <img class="h-32 rounded-[5px]" src="shop4.png" alt="">
+                <img class="h-32 rounded-[5px]" src="shop5.png" alt="">
+                <img class="h-32 rounded-[5px]" src="shop6.png" alt="">
+            </div>
+        </div>
+
+        <div class="buy">
+            <p class="text-center text-green-900 mt-10 font-serif font-bold">Watch & Buy</p>
+
+            <div class="review flex  gap-3 justify-center mt-5">
+                <iframe class="rounded-md" width="185" height="257" src="https://www.youtube.com/embed/QcAjMD4nK_s"
+                    title="Mere hair regrowth Ka secret❤️ #youtubeshorts #hairgrowth" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe class="rounded-md" width="185" height="257" src="https://www.youtube.com/embed/fAdQpagoDvk"
+                    title="Sayy Moroccan Detan Face Mask Review🔥 Tanned skin ka Summer Saviour😱 #facemask #review #shorts #reel"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe class="rounded-md" width="185" height="257" src="https://www.youtube.com/embed/T9P8ElLNTqo"
+                    title="SAYY review" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe class="rounded-md" width="185" height="257" src="https://www.youtube.com/embed/Ge-xH3kwirw"
+                    title="Savy Scalp Revival Hair Serum Honest Review #hairgrowth #hairrevival @savyscalprevivalserium"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+        </div>
+
+        <div class="new">
+            <p class="text-center text-green-900 mt-10 font-serif font-bold">New Arrivals</p>
+
+            <div class="cards">
+                <div class="part1 flex justify-center gap-5 mt-5">
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product1.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p1.jpg" alt="">
+
+                    </div>
+
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product2.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p2.jpg" alt="">
+
+                    </div>
+
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product3.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p3.jpg" alt="">
+
+                    </div>
+
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product4.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p4.jpg" alt="">
+
+                    </div>
+                </div>
+
+                <div class="part1 flex justify-center gap-5 mt-5">
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product5.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p4.jpg" alt="">
+
+                    </div>
+
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product6.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p5.jpg" alt="">
+
+                    </div>
+
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product7.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p6.jpg" alt="">
+
+                    </div>
+
+                    <div class="card1 h-[230px] w-[180px] border relative group overflow-hidden">
+
+                        <img class="h-[230px] w-full p-1 absolute transition-opacity duration-500 group-hover:opacity-0"
+                            src="product8.jpg" alt="">
+
+
+                        <img class="h-[230px] w-full p-1 absolute opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                            src="p7.jpg" alt="">
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="post">
+            <img class="mt-3" src="Sayy-Banners.webp" alt="">
+        </div>
+    <div class="bg-[#F7F3EE] py-10 px-4">
+
+    <!-- Client Section -->
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-start">
+
+        <!-- Left -->
+        <div class="text-center">
+            <h1 class="text-3xl md:text-2xl mt-10 font-bold text-[#0A3A2A]">
+                Our Clientele
+            </h1>
+
+            <p class="text-gray-500 text-sm mt-3">
+                Let our customers speak for us!
+            </p>
+        </div>
+
+        <!-- Right Cards -->
+        <div class="flex gap-4 overflow-x-auto">
+
+            <div class="min-w-[220px] bg-[#DCE8D5] rounded-xl p-5">
+                ⭐⭐⭐⭐⭐
+                <p class="mt-4 text-sm">
+                    I have been using SAYY Scalp Revival Hair Oil...
+                </p>
+
+                <h4 class="font-medium mt-8">
+                    Sarthak
+                </h4>
+            </div>
+
+            <div class="min-w-[220px] bg-[#DCE8D5] rounded-xl p-5">
+                ⭐⭐⭐⭐⭐
+                <p class="mt-4 text-sm">
+                    My hair feels thicker and healthier...
+                </p>
+
+                <h4 class="font-medium mt-8">
+                    Krati
+                </h4>
+            </div>
+            <div class="min-w-[220px] bg-[#DCE8D5] rounded-xl p-5">
+                ⭐⭐⭐⭐⭐
+                <p class="mt-4 text-sm">
+                    My hair feels thicker and healthier...
+                </p>
+
+                <h4 class="font-medium mt-8">
+                    Krati
+                </h4>
+            </div>
+            <div class="min-w-[220px] bg-[#DCE8D5] rounded-xl p-5">
+                ⭐⭐⭐⭐⭐
+                <p class="mt-4 text-sm">
+                    My hair feels thicker and healthier...
+                </p>
+
+                <h4 class="font-medium mt-8">
+                    Krati
+                </h4>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Shop Gram -->
+    <div class="max-w-6xl mx-auto mt-14">
+
+        <h2 class="text-center text-xl font-bold text-[#0A3A2A] mb-8">
+            Shop Gram
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-5 ml-10 ">
+
+            <img class="rounded-xl h-40 w-40 object-cover hover:scale-105 duration-500"
+                src="pro1.png">
+
+            <img class="rounded-xl h-40 w-40 object-cover hover:scale-105 duration-500"
+                src="pro2.jpg">
+
+            <img class="rounded-xl h-40 w-40 object-cover hover:scale-105 duration-500"
+                src="pro3.jpg">
+
+            <img class="rounded-xl h-40 w-40 object-cover hover:scale-105 duration-500"
+                src="pro4.jpg">
+
+            <img class="rounded-xl h-40 w-40 object-cover hover:scale-105 duration-500"
+                src="pro5.jpg">
+
+        </div>
+
+    </div>
+
+    
+
+</div>
+
+
+<footer class="bg-[#889a72] text-white py-8 px-10 text-sm">
+
+<div class="max-w-6xl mx-auto">
+
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+<!-- Contact -->
+<div>
+<h2 class="font-bold text-lg mb-4">Get in Touch</h2>
+
+<p><span class="font-bold">Address:</span> B-25 New Sachivalaya Vihar,<br>
+Sanganer, Jaipur, Rajasthan 302019</p>
+
+<p class="mt-2">
+<span class="font-bold">Contact:</span> +91 92573 21227
+</p>
+
+<p class="mt-2">
+<span class="font-bold">Email:</span> Care@sayy.in
+</p>
+
+<div class="mt-4 border w-10 h-10 rounded-full flex items-center justify-center">
+<i class="fa-brands fa-instagram"></i>
+</div>
+
+</div>
+
+
+<!-- Brand -->
+<div>
+<h2 class="font-bold text-lg mb-4">Brand</h2>
+
+<ul class="space-y-3">
+<li>About Us</li>
+<li>Contact Us</li>
+</ul>
+</div>
+
+
+<!-- Links -->
+<div>
+<h2 class="font-bold text-lg mb-4">Useful Links</h2>
+
+<ul class="space-y-3">
+<li>Privacy Policy</li>
+<li>Refund Policy</li>
+<li>Shipping Policy</li>
+<li>Terms of Service</li>
+</ul>
+
+</div>
+
+
+<!-- Subscribe -->
+<div>
+
+<h2 class="font-bold text-lg mb-4">
+Sign Up for Email
+</h2>
+
+<p class="mb-5">
+Sign up to get first dibs on new arrivals,
+sales and exclusive content.
+</p>
+
+<div class="flex">
+
+<input type="email"
+placeholder="Enter email"
+class="px-3 py-2 w-full text-black outline-none rounded-l">
+
+<button
+class="bg-green-900 px-4 rounded-r">
+Subscribe →
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<hr class="my-8 border-gray-300">
+
+<div class="text-center text-sm">
+© 2026 SAYY. All rights reserved.
+</div>
+
+</div>
+
+
+<!-- WhatsApp -->
+<div class="fixed bottom-5 right-5">
+
+<div class="bg-green-500 w-12 h-12 rounded-full flex items-center justify-center shadow-lg">
+
+<i class="fa-brands fa-whatsapp text-2xl"></i>
+
+</div>
+
+</div>
+
+</footer>
+    </div>
+
+</body>
+
+</html>
