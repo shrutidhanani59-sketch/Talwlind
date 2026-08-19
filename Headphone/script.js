@@ -38,6 +38,10 @@ let index = 0;
 
 function changeContent() {
 
+    image.classList.remove("slide-down");
+
+    void image.offsetWidth;
+
     image.src = images[index];
 
     document.body.style.background = gradients[index];
@@ -46,12 +50,18 @@ function changeContent() {
 
     description.innerText = descriptions[index];
 
+    image.classList.add("slide-down");
+
     index++;
 
     if (index === images.length) {
         index = 0;
     }
 }
+
+changeContent();
+
+setInterval(changeContent, 3000);
 
 changeContent();
 
